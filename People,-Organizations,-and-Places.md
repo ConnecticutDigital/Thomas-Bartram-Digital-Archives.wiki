@@ -1,2 +1,2 @@
-# People - <persName>
+# People - "<persName>"
 All of the people that are mentioned in the text get tagged with <persName> elements. Each <persName> element gets an @ref attribute value with a # reference indicator to the xml:id that each person should have in the "<back>" of the XML file. Below we provide and example of the <persName> element and the corresponding entry in the <listPerson> section of the "<back>" of the XML file.
