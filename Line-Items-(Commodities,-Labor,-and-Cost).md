@@ -1,0 +1,1 @@
+We are using a list/list-item system of markup. A new list is started for each new "margin" heading or larger "group" heading. A <list> element groups together all of the lines under any single heading. Each line sits inside of an <item> element. Below are several examples of "items" and explanations of the various "item" parts.
