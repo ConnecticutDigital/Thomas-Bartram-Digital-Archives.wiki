@@ -1,5 +1,5 @@
 # Welcome to the Thomas Bartram Digital Archives <a href="https://en.wikipedia.org/wiki/Wiki">wiki</a>
-This digital repository ("repo") hosts the transcription, encoding, and presentation efforts of digitizing Thomas Bartram's 1801-1838 Merchant and Shipping Account Log Book from Black Rock, Fairfield, Connecticut by members of the Black Rock Historical Society. The following wiki is our official codebook. The project codebook describes and provides examples of the TEI XML encoding used on this project. Each page of this wiki (after this one) will detail a single aspect or group of related aspects of our encoding process.
+This digital repository ("repo") hosts the transcription, encoding, and presentation efforts of digitizing Thomas Bartram's 1801-1838 Merchant and Shipping Account Log Book from Black Rock, Fairfield, Connecticut by members of the Black Rock Historical Society. The following wiki is our official codebook. The project codebook describes and provides examples of the <a href="http://www.tei-c.org/index.xml">TEI XML</a>encoding used on this project. Each page of this wiki (after this one) will detail a single aspect or group of related aspects of our encoding process.
 
 ***
 
