@@ -1,4 +1,4 @@
-Below is our basic superstructure of the typical account book page. Not all of the pages in Bartram's log are identical; therefore, there are portions of this basic structure at are removed on some pages. However, we are providing here the most common version of the **outer**, structural markup.
+Below is our basic superstructure of the typical account book page. Not all of the pages in Bartram's log are identical; therefore, there are portions of this basic structure that are removed on some pages. However, we are providing here the most common version of the **outer**, structural markup.
 
 ***
 ````
