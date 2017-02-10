@@ -1,4 +1,4 @@
-In our transcriptions, Bartram's spelling and punctuation are retained. Where Bartram's spelling and hyphenation of words deviates from the standard, in order to facilitate searching we are using the TEI elements `<choice>`, `<sic>`, and `<reg>` to encode both Bartram's spelling and the regular international standard of Oxford English spelling (following the first listed spelling in the Oxford English Dictionary).  
+In our transcriptions, Bartram's spelling and punctuation are retained. Where Bartram's spelling and hyphenation of words deviates from the standard, in order to facilitate searching we are using the <a href="http://www.tei-c.org/index.xml"> TEI</a> elements `<choice>`, `<sic>`, and `<reg>` to encode both Bartram's spelling and the regular international standard of Oxford English spelling (following the first listed spelling in the Oxford English Dictionary).  
   
 ````
 <item>
