@@ -4,18 +4,18 @@ We are using a list/list-item system of markup. A new list is started for each n
   
 ````
 <item>Joiners Bill Framing &amp; Covering Barn
-   <measure type="currency" unit="£sd" quantity="09_18_00">9 18 0</measure>
+   <measure type="currency" unit="£sd" ana="09_18_00">9 18 0</measure>
 </item>
 <item>
    <measure commodity="frame" unit="whole" quantity="1">Frame for Barn</measure>
    <g ref="#longHyphen" n="6"/>
-   <measure type="currency" unit="£sd" quantity="03_06_00">3 6 0</measure>
+   <measure type="currency" unit="£sd" ana="03_06_XX">3 6</measure>
 </item>
 ````
-We use the `<measure>` element and `@commodity` attribute to indicate specific commodities bought and sold. Most lines contain a commodity unless the line is an indication of labor or service provided. In the above examples, we have marked for the barn frame in the second `<item>`, but in the previous `<item>` framing and covering are forms of labor that we are, as of yet, wrapping in a child element of `<item>`. When a commodity's unit is not a defined measurable unit we use the value "whole" to indicate a whole "whatever the commodity attribute indicates". 
-Most of the lines also have a cost/price listed to the right of the commodity/service. We have developed a notation system which lists this cost/price as a standardized pound-shilling-pence unit value (£sd) in a six digit sequence (seen in the above `@quantity` attributes of the `<measure type="currency">` elements). This method makes for easy retrieval of the values when we process this information later. 
-
-If no number is indicated, we place an 'x', and if a zero is indicated then a zero is notated, however if there is no number then an x is placed. So if there are only four of the six numbers indicated, the measure will be XX_36_24. If the same numbers have two zeros as the first two numbers, then we will note it as: 00_36_24.  **Note:** Some characters are reserved in XML; you can see an example of this in the first item (& = &amp;).
+We use the `<measure>` element and `@commodity` attribute to indicate specific commodities bought and sold. Most lines contain a commodity unless the line is an indication of labor or service provided. In the above examples, we have marked for the barn frame in the second `<item>`, but in the previous `<item>` framing and covering are forms of labor that we are not, as of yet, wrapping in a child element of `<item>`. When a commodity's unit is not a defined measurable unit we use the value "whole" to indicate a whole "whatever the commodity attribute indicates". 
+Most of the lines also have a cost/price listed to the right of the commodity/service. We have developed a notation system which lists this cost/price as a standardized pound-shilling-pence unit value (£sd) in a six digit sequence separated by underscores (`_`). This sequence notation can be seen in the above `@ana` attributes of the `<measure type="currency">` elements. Notice our `@ana` in the second item has double Xs (`XX`), which indicates there is no value to be transcribed for the corresponding value in the sequence. So for this example above, the author of the manuscript left the pence column blank. This method makes for easy retrieval of the values when we process this information later.  
+  
+ **Note: Some characters are reserved in XML; you can see an example of this in the first item (& = `&amp;`).**
 
 ***
   
@@ -24,7 +24,7 @@ If no number is indicated, we place an 'x', and if a zero is indicated then a ze
    <g ref="#stItem"/>
    <measure commodity="flaxseed" quantity="6.5" unit="whole">6 1/2 of flax</measure>
    <g ref="#longHyphen" n="4"/> at 
-   <measure type="currency" unit="£sd" quantity="01_00_00">1</measure>
+   <measure type="currency" unit="£sd" quantity="010000">1</measure>
 </item>
 <item>
    <g ref="#stItem"/>
