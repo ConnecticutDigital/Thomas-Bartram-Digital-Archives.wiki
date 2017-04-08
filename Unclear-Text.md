@@ -11,8 +11,7 @@ Due to the age and nature of the text being transcribing, there are frequent ins
 ````
 <item>
    <g ref="#stItem"/> Taning &amp; Curring 3 
-   <unclear reason="illegible" unit="words" quantity="1">
-      <supplied resp="#RF">Hides</supplied>
+   <unclear reason="illegible" unit="words" quantity="1"><supplied resp="#RF">Hides</supplied>
    </unclear>
    <measure type="currency" unit="£sd" quantity="000000">0</measure>
 </item>
@@ -26,8 +25,7 @@ The above  code indicates the text was difficult to make out, but the encoder ma
 <item>
    <persName ref="#DavidJudson">David Judson</persName>
    <g ref="#longHyphen" n="1"/> 18 <g ref="#longHyphen" n="1"/
-   <unclear reason="strikethrough" unit="words" quantity="1">
-      <supplied resp="#RF">No></supplied>
+   <unclear reason="strikethrough" unit="words" quantity="1"><supplied resp="#RF">No></supplied>
    </unclear> hay
 </item>
 ````
