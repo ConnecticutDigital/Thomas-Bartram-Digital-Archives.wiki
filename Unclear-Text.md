@@ -45,6 +45,6 @@ In this instance, the text was crossed out but we were still able to make an edu
 ````
 When the text is illegible and there is no best guess provided the `<unclear>` element is self-closing.  
 For characters:
-<unclear quantity="1" unit="chars" reason="illegible"/>
+````<unclear quantity="1" unit="chars" reason="illegible"/>````
 For words
-<unclear quantity="2" unit="words" reason="illegible">
+````<unclear quantity="2" unit="words" reason="illegible">````
