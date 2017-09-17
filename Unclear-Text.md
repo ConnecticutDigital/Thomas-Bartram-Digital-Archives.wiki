@@ -49,3 +49,14 @@ For characters:
 
 For words
 ````<unclear quantity="2" unit="words" reason="illegible">````
+
+## Unclear Text with More Than One Suggestion  
+````
+<choice>
+      <unclear reason="illegible" unit="words" quantity="1">
+          <supplied cert="low" resp="#SG" n="1">shil</supplied>
+          <supplied cert="medium" resp="#SG #RP" n="2">shot</supplied>
+      </unclear>
+</choice>
+````
+Use this markup to indicate when there are more than one suggestion for the portion of unclear text. Notice there are now two `<supplied>` elements with in the `<unclear>`. The `@n` indicates the order of transcription, with 1 being the first transcribed suggestions and so forth. The '@cert' indicates the certainty of the suggestion. with high being more sure and low being least sure. The `<supplied>` with the highest `@cert` should have more than one editor's intials in the `@resp` attribute to indicate the certainty has been proofed by more than one person.  
