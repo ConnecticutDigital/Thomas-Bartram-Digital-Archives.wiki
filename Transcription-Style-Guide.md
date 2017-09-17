@@ -1,0 +1,67 @@
+## Getting Started
+  
+At the beginning of the transcription please include your full name and your editor initials followed by the filename of the manuscript image.  
+  
+````
+Rebecca Parker #RP
+Bartram-Thomas_Vol-001_1801-1819_034.jpg
+````
+ 
+## Basic Transcription Structure 
+  
+The entire transcription should be wrapped in square bracketed beginning and end markers. 
+  
+````
+[Start Page 34]
+Transcription Goes Here!
+[End Page 34]
+````
+ 
+For each line of text appearing on the manuscript create a new line in the transcription. So if there is just a date on a line in the manuscript there should be just a date on the line in the transcription. If multiple things appear on one line in the manuscript do not separate them, keep everything on the same line in the transcript. 
+    
+![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/singleLine_TranscriptionExample.png)  
+  
+Notice in the image above there is a date, a listed service, and a cost. All of these would go on a single line in the transcription. 
+  
+````
+February 3 1806 To mend Dung fork & Make over Lead -- 0 2 0
+````
+ 
+Do not enter multiple blank lines even if they appear on the manuscript; however, indicate with a single blank line when there is a clear separation between portions of the text. 
+  
+![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/multBlankLines_TranscriptionExample.png) 
+    
+Transcriber notes are very important. Think of these notes as breadcrumbs for the encoder. Provide detail on your reasoning for suggesting unclear text or giving insight on certain people/places. All notes need to have your editor initials as well as the date the note was provided.  
+  
+````
+[! #RP:2017-09-17: Here is my note.]
+````
+ 
+## Unclear Text and Idiosyncratic Spelling 
+  
+For text that you are unsure of and do not have a suggestion please indicate for each unsure word `[?]`. If the text is unclear and you wish to provide a suggestion indicate the word is unclear and your suggestion with `[?dog]`. When you have more than one possible suggestion include both suggestions in a single square bracket like this `[?dog, dig]`. Please put the suggestion you are most confident of as the first item in the square brackets. If a text is unclear because it is crossed out indicate the text is crossed out by surrounding suggestion with `[strikethrough]`. For example, `[strikethrough][?iron][strikethrough]` OR `[strikethrough][?][strikethrough]`.
+ 
+For instances where Bartram's text is misspelled or not the modern-day spelling please include the word and then the "correct" spelling in square brackets. For example, `shew [shoe]` or `bookes [books]`. We intend to keep Bartram's spelling in the manuscript-transcription view of the site; however, it is necessary for analysis purposes that we have consistent spelling across services, commodities, people's names, and place names.  
+  
+##  People and Places 
+  
+Surround people's names with `[person]`: `[person] Elijah hatch [person]` 
+Surround place names with `[place]`: `[place] Mill River [place]` 
+  
+## Hyphens 
+  
+When a hyphen appears anywhere in the manuscript (whether a long hyphen or regular one) use the regular hyphen: `-`. Include as many hyphens as you see no matter where in the manuscript. Therefore, a word has a hyphen in it then include it OR there are 8 hyphens between the service/commodity and the price/cost include 8 hyphen characters. In the encoding, we have special notation for the hyphens that appear between service/commodity and the price/cost that relies on a count of the hyphens present so it is important that the transcriber captures all of the hyphens. 
+  
+## Currency Notation 
+  
+When indicating currency that appears on the far right of the manuscript page (the three columns) 
+  
+![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/currency_TranscriptionExample.png) 
+  
+Please provide a value for all 3 columns. If the column is blank indicate `[0]` so the encoder knows there is not a literal `0` in that column. Only write a `0` without brackets if there is an actual 0 in the column. Do not separate values with decimal points; only separate with whitespace. If there is a literal `£` before the currency please include it in the transcription; however, do not include a `£` to indicate currency. The encoder is aware the values in the far right columns are currency and we want to keep true to Bartram's notation. 
+  
+Use `[total]` around currency that appears to be Bartram's totaling of the columns: `[total] 37 1 6 [total]`  
+  
+![](https://github.com/ConnecticutDigital/Thomas-Bartram-Digital-Archives/blob/master/sandbox/total_TranscriptionExample.png) 
+  
+When Bartram indicates currency within a line item and a `$` or `£` are present be sure to include those mimicking Bartram's notation.
